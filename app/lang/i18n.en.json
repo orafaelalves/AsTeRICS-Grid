@@ -348,6 +348,8 @@
   "incompatibleDataModelVersion": "Incompatible data model version!",
   "loginWithOtherUser": "Login with other user",
   "password": "Password",
+  "showPassword": "Show password",
+  "hidePassword": "Hide password",
   "rememberThisUserAndMakeItAvailableForOfflineUse": "Remember this user and make it available for offline use",
   "login": "Login",
   "doNotCheckForAOnetimeLoginOnForeign": "Do not check for a one-time login on a foreign device.",
